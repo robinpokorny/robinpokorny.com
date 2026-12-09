@@ -93,7 +93,7 @@ The technical work runs overnight without him. The social work fills his day, an
 
 ## FOMO and metrics
 
-Julia believes FOMO in organisations ‘is driven by executives mostly’. A CTO reads on X that PRs are dead and asks you to reörganise so that yours die too. She sees engineering leads as a *Bollwerk* (German for the last line of defence) whose answer goes:
+Julia believes FOMO in organisations ‘is driven by executives mostly’. A CTO reads on X that PRs are dead and asks you to reorganise so that yours die too. She sees engineering leads as a *Bollwerk* (German for the last line of defence) whose answer goes:
 
 > ‘Are you f***ing crazy? We need these PRs to check the following things that add value for our customers.’
 >
