@@ -61,6 +61,11 @@ exclude:
   - vendor/ruby/
   - theme/ # ignore the theme
   - README.md
+  - CLAUDE.md
+  - api/
+  - package.json
+  - package-lock.json
+  - vercel.json
 
 # Front Matter Defaults
 defaults:
