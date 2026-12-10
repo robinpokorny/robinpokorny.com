@@ -1,12 +1,19 @@
 ---
 title: I Asked Four Engineers about the Future of the Developer
 date: 2026-12-08T09:00:00.000+01:00
-excerpt: "I led a discussion on the future of the developer at React Day Berlin
+image: https://res.cloudinary.com/dljslvfla/image/upload/c_fill,h_720,w_1280/v1796903242/RDB2026_233_DSC08883_mesosn.jpg
+excerpt: I led a discussion on the future of the developer at React Day Berlin
   and the AI Coding Summit. It produced four tensions and no cookie-cutter
   recipe. AI made the technical half of software cheaper and faster. The social
-  half takes as long as it always did."
+  half takes as long as it always did.
 ---
-On Friday, 4 December I led a discussion called *The Future of the Developer: Craft and Competence in the Age of AI*, a joint session of [React Day Berlin](https://reactday.berlin/) and the [AI Coding Summit](https://aicodingsummit.com/berlin/). I opened by saying that I hope most of us are developers and most of us want to have a future. So we should discuss it.
+
+On Friday, 4 December I led a discussion called _The Future of the Developer: Craft and Competence in the Age of AI_, a joint session of [React Day Berlin](https://reactday.berlin/) and the [AI Coding Summit](https://aicodingsummit.com/berlin/). I opened by saying that I hope most of us are developers and most of us want to have a future. So we should discuss it.
+
+<figure class="align-right portrait">
+  <img src="https://res.cloudinary.com/dljslvfla/image/upload/c_auto,g_north_west,h_1280,w_720/v1796904017/RDB2026_120_DSC01525_dysbgi.jpg" alt="Discussion Room banner showing the schedule for The Future of the Developer session">
+  <figcaption>The Discussion Room banner outside</figcaption>
+</figure>
 
 With me:
 
@@ -34,6 +41,11 @@ Scott had the same crisis while on parental leave, then came back ‘busier than
 > ‘Is the feature better because I made you do that? I can’t prove that it’s better.’
 >
 > **Scott Batson**
+
+<figure class="align-center">
+  <img src="https://res.cloudinary.com/dljslvfla/image/upload/t_Thumb/v1796904084/RDB2026_228_DSC08875_j6ocxy.jpg" alt="Speakers seated around a table surrounded by a circle of attendees in the discussion room">
+  <figcaption>The discussion room at React Day Berlin and the AI Coding Summit.</figcaption>
+</figure>
 
 He now goes by advice a senior engineer gave him early in his career: ‘the best thing a feature can be is done’.
 
@@ -72,12 +84,12 @@ Scott tried anyway.
 
 Scott, Mark and Violina limit themselves on purpose, and so do I:
 
-| Who | Limit | In our words |
-| :--- | :--- | :--- |
-| Scott | two tracks | ‘contextually I cannot think of that many features’ |
-| Mark | three to five chat sessions | ‘about the limit that I can juggle in my head’ |
-| Violina | two projects | ‘at the end I have to verify everything’ |
-| Me | two main tasks | ‘the burner method: front burner, back burner, and the rest in the kitchen sink’ |
+| Who     | Limit                       | In our words                                                                     |
+| ------- | --------------------------- | -------------------------------------------------------------------------------- |
+| Scott   | two tracks                  | ‘contextually I cannot think of that many features’                              |
+| Mark    | three to five chat sessions | ‘about the limit that I can juggle in my head’                                   |
+| Violina | two projects                | ‘at the end I have to verify everything’                                         |
+| Me      | two main tasks              | ‘the burner method: front burner, back burner, and the rest in the kitchen sink’ |
 
 Four people, four limits. None of us got past five but each of us found ours by trying.
 
@@ -93,13 +105,18 @@ The technical work runs overnight without him. The social work fills his day, an
 
 ## FOMO and metrics
 
-Julia believes FOMO in organisations ‘is driven by executives mostly’. A CTO reads on X that PRs are dead and asks you to reorganise so that yours die too. She sees engineering leads as a *Bollwerk* (German for the last line of defence) whose answer goes:
+Julia believes FOMO in organisations ‘is driven by executives mostly’. A CTO reads on X that PRs are dead and asks you to reorganise so that yours die too. She sees engineering leads as a _Bollwerk_ (German for the last line of defence) whose answer goes:
 
-> ‘Are you f***ing crazy? We need these PRs to check the following things that add value for our customers.’
+> ‘Are you f\*\*\*ing crazy? We need these PRs to check the following things that add value for our customers.’
 >
 > **Julia Kordick**
 
 For some team with some harness, dropping PRs may be a sound decision. Copying it is a different decision.
+
+<figure class="align-left">
+  <img src="https://res.cloudinary.com/dljslvfla/image/upload/t_Thumb/v1796904039/RDB2026_226_DSC01702_ddcphx.jpg" alt="Scott Batson speaking alongside Violina Popova, Robin Pokorny, and Julia Kordick">
+  <figcaption>Left to right: Scott Batson, Julia Kordick, me, and Violina Popova.</figcaption>
+</figure>
 
 [Cynefin](https://thecynefin.co/about-us/about-cynefin-framework/) explains why. The framework sorts problems by how clearly cause leads to effect. Where the link is obvious, best practice exists. An engineering organisation is a complex problem: you only learn what works by trying it, or in Cynefin terms you **probe, sense and respond**. A practice copied from another company arrives without the context that made it work there.
 
@@ -148,6 +165,11 @@ Julia has seen two organisations answer this in opposite ways:
 Opposite decisions, and Julia saw each one work in its own organisation. In both, the senior’s attention goes to the junior before the junior’s code. As Julia said, ‘as long as this works for you, it’s probably fine’.
 
 ## Zero recipes
+
+<figure class="align-right">
+  <img src="https://res.cloudinary.com/dljslvfla/image/upload/t_Thumb/v1796904030/RDB2026_189_DSC01639_saf2dc.jpg" alt="Mark Erikson gesturing while speaking during the discussion">
+  <figcaption>Mark Erikson sharing his perspective during the discussion.</figcaption>
+</figure>
 
 In [the tech lead post](https://robinpokorny.com/blog/ai-made-every-developer-a-tech-lead-now-what/) I used Michael Plöd’s delegation grid: how far you delegate to AI depends on how complex the task is and how core it is to your business.
 

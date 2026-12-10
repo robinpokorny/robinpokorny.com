@@ -23,7 +23,8 @@ a img.align-center {
 
 figure.align-center {
 
-  img {
+  img,
+  amp-img {
     display: block;
     margin-right: auto;
     margin-left: auto;
@@ -46,6 +47,47 @@ a img.align-left {
   margin-right: 1rem;
   margin-bottom: 1rem;
   float: left;
+}
+
+figure.align-left,
+figure.align-right,
+amp-img.align-left,
+amp-img.align-right {
+  float: none;
+  width: 100%;
+  margin: 1rem 0 1.5rem;
+
+  &.portrait {
+    max-width: 320px;
+    margin-right: auto;
+    margin-left: auto;
+  }
+}
+
+@include breakpoint($medium) {
+  figure.align-right,
+  amp-img.align-right {
+    float: right;
+    width: 45%;
+    margin: 0.25rem 0 1rem 1.5rem;
+
+    &.portrait {
+      width: 35%;
+      max-width: none;
+    }
+  }
+
+  figure.align-left,
+  amp-img.align-left {
+    float: left;
+    width: 45%;
+    margin: 0.25rem 1.5rem 1rem 0;
+
+    &.portrait {
+      width: 35%;
+      max-width: none;
+    }
+  }
 }
 
 /*
