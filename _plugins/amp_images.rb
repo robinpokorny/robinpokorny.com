@@ -3,9 +3,43 @@
 # https://github.com/juusaw/amp-jekyll/blob/master/LICENSE
 require 'nokogiri'
 require 'fastimage'
+require 'json'
+require 'fileutils'
 
 module Jekyll
   module AmpFilter
+    CACHE_PATH = File.join('.jekyll-cache', 'amp_image_sizes.json')
+
+    def self.size_cache
+      @size_cache ||= begin
+        if File.file?(CACHE_PATH)
+          JSON.parse(File.read(CACHE_PATH))
+        else
+          {}
+        end
+      rescue StandardError
+        {}
+      end
+    end
+
+    def self.save_size_cache
+      FileUtils.mkdir_p(File.dirname(CACHE_PATH))
+      File.write(CACHE_PATH, JSON.pretty_generate(size_cache))
+    rescue StandardError
+      nil
+    end
+
+    def self.remote_image_size(url)
+      cached = size_cache[url]
+      return cached if cached.is_a?(Array) && cached.length == 2
+
+      size = FastImage.size(url)
+      if size && size[0] && size[1]
+        size_cache[url] = size
+        save_size_cache
+      end
+      size
+    end
     # Filter for HTML 'img' elements.
     # Converts elements to 'amp-img' and adds additional attributes
     # Parameters:
@@ -31,7 +65,12 @@ module Jekyll
           # For now, the only solution is to skip the build and generate the AMP files after the site has beem successfully built.
           # TODO: find a better solution.
           begin
-            size = FastImage.size(src)
+            size = if image['src'].start_with?('http://', 'https://')
+              AmpFilter.remote_image_size(src)
+            else
+              FastImage.size(src)
+            end
+            raise 'No dimensions returned' unless size && size[0] && size[1]
             image['width']  = size[0]
             image['height'] = size[1]
           rescue Exception => e
