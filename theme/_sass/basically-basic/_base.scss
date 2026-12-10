@@ -98,7 +98,9 @@ pre {
 
 figcaption {
   margin: 0.5rem 0;
+  color: tint($text-color, 35%);
   font-size: 80%;
+  line-height: 1.4;
 }
 
 a {

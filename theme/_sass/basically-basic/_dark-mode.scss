@@ -168,6 +168,10 @@ $dark-code-bg: #0f0f23;
     border-top-color: $dark-border;
   }
 
+  figcaption {
+    color: rgba($dark-text, 0.75);
+  }
+
   /* Newsletter */
   .newsletter input[type="email"] {
     background-color: $dark-code-bg;
@@ -241,6 +245,10 @@ $dark-code-bg: #0f0f23;
 
 #dark-mode-checkbox:checked ~ .canvas .entry:not(:last-child) {
   border-bottom-color: $dark-border;
+}
+
+#dark-mode-checkbox:checked ~ .canvas figcaption {
+  color: rgba($dark-text, 0.75);
 }
 
 #dark-mode-checkbox:checked ~ .canvas .btn {

@@ -226,7 +226,10 @@
 }
 
 .entry-content {
-  > p:first-child {
+  @include clearfix();
+
+  > p:first-child,
+  > figure:first-child + p {
     font-size: 1.125em;
     line-height: 1.625;
   }
@@ -237,7 +240,12 @@
   h4,
   h5,
   h6 {
+    clear: both;
     color: tint($text-color, 25%);
+  }
+
+  blockquote {
+    display: flow-root;
   }
 }
 
