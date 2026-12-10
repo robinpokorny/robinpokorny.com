@@ -1,14 +1,13 @@
 /* ==========================================================================
-   Opera theme skin (custom)
+   Opera theme skin
    ========================================================================== */
 
 @forward "../variables" with (
-  $base-color: #393e46 !default,
-  $text-color: #181c22 !default,
-  $accent-color: #c44536 !default,
-  $background-color: #eeeeee !default,
+  $base-color: #3a4750 !default,
+  $text-color: #303841 !default,
+  $accent-color: #8b5c7e !default,
+  $background-color: #eee !default,
   $code-background-color: #fff !default,
-  $border-color: rgba(#181c22, 0.15) !default,
-  $overlay-color: #393e46 !default,
-  $sidebar-background-color: #fff !default
+  $border-color: rgba(#303841, 0.25) !default,
+  $overlay-color: #fff !default
 );
