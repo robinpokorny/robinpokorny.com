@@ -7,9 +7,11 @@ import {
   renderBody,
 } from "./_lib/oauth2";
 
+const encoder = new TextEncoder();
+
 const statesMatch = (expected: string, actual: string): boolean => {
-  const a = Buffer.from(expected, "utf8");
-  const b = Buffer.from(actual, "utf8");
+  const a = encoder.encode(expected);
+  const b = encoder.encode(actual);
   return a.length === b.length && crypto.timingSafeEqual(a, b);
 };
 
