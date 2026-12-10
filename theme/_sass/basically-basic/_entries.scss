@@ -244,8 +244,16 @@
   h4,
   h5,
   h6 {
-    clear: both;
     color: tint($text-color, 25%);
+  }
+
+  > h1,
+  > h2,
+  > h3,
+  > h4,
+  > h5,
+  > h6 {
+    clear: both;
   }
 
   blockquote {
