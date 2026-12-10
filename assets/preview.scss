@@ -4,9 +4,9 @@
 @charset "UTF-8";
 
 // Theme skin
-@import "basically-basic/themes/{{ site.data.theme.skin | default: 'default' }}";
+@use "basically-basic/themes/{{ site.data.theme.skin | default: 'default' }}" as *;
 
-@import 'basically-basic';
+@use 'basically-basic';
 
 // Match Decap CMS markdown preview structure to Jekyll/Rouge output
 .entry-content {

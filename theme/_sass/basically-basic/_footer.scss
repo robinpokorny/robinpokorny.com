@@ -2,6 +2,10 @@
    Footer
    ========================================================================== */
 
+@use "functions" as *;
+@use "mixins" as *;
+@use "variables" as *;
+
 .site-footer {
   margin-top: 4rem;
   color: tint($text-color, 20%);

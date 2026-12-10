@@ -66,8 +66,5 @@ featured_talk: https://www.frontkon.tech/events/frontkon-26/talks/ai-made-every-
         <a href="{% link talks.md %}" class="btn">All talks <span class="icon icon--arrow-right">{% include icon-arrow-right.svg %}</span></a>
       </div>
     </div>
-    <div style="margin-top: 7rem;">
-      {% include newsletter.html %}
-    </div>
   </div>
 </main>

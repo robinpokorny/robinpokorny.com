@@ -2,6 +2,8 @@
    Dark Mode Support
    ========================================================================== */
 
+@use "variables" as *;
+
 /* Dark mode color scheme */
 $dark-bg: #1a1a2e;
 $dark-text: #eaeaea;
@@ -170,13 +172,6 @@ $dark-code-bg: #0f0f23;
 
   figcaption {
     color: rgba($dark-text, 0.75);
-  }
-
-  /* Newsletter */
-  .newsletter input[type="email"] {
-    background-color: $dark-code-bg;
-    border-color: $dark-border;
-    color: $dark-text;
   }
 
   /* Tables */

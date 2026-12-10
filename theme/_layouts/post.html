@@ -8,8 +8,7 @@ layout: default
   <div class="inner">
     <article class="entry-wrap">
       <div class="entry-content">{{ content }}</div>
-      {% include newsletter.html %}
-      <div style="margin-top: 7rem">
+      <div class="latest-posts">
         <header class="section-title">
           <h2>Latest posts</h2>
         </header>
@@ -19,7 +18,6 @@ layout: default
           {% endfor %}
         </div>
       </div>
-      {% if site.disqus.shortname %} {% include disqus_comments.html %} {% endif %}
     </article>
   </div>
 </main>

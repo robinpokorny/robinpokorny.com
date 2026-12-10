@@ -2,6 +2,9 @@
    Base elements
    ========================================================================== */
 
+@use "functions" as *;
+@use "variables" as *;
+
 html {
   @include fluid-type($min-vw, $max-vw, $min-font-size, $max-font-size);
 }
