@@ -2,8 +2,10 @@
    Soft theme skin
    ========================================================================== */
 
+@use "sass:color";
+
 /* Colors */
-$base-color: mix(#625772, #a9eee6, 75%) !default;
+$base-color: color.mix(#625772, #a9eee6, 75%) !default;
 $text-color: #625772 !default;
 $accent-color: #e85482 !default;
 $background-color: #fefaec !default;
