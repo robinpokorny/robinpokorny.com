@@ -2,6 +2,10 @@
    Sidebar
    ========================================================================== */
 
+@use "functions" as *;
+@use "mixins" as *;
+@use "variables" as *;
+
 .sidebar {
   position: fixed;
   top: 0;

@@ -2,6 +2,10 @@
    Layout
    ========================================================================== */
 
+@use "functions" as *;
+@use "mixins" as *;
+@use "variables" as *;
+
 .canvas {
   position: relative;
   width: 100%;

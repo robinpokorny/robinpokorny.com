@@ -2,6 +2,8 @@
    Contact lists
    ========================================================================== */
 
+@use "mixins" as *;
+
 .contact-list {
   @include list-unstyled;
 

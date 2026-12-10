@@ -2,6 +2,8 @@
    Dark Mode Support
    ========================================================================== */
 
+@use "variables" as *;
+
 /* Dark mode color scheme */
 $dark-bg: #1a1a2e;
 $dark-text: #eaeaea;

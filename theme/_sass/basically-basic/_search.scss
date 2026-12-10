@@ -2,6 +2,10 @@
    SEARCH
    ========================================================================== */
 
+@use "functions" as *;
+@use "mixins" as *;
+@use "variables" as *;
+
 .search-toggle {
   margin-left: 1rem;
   margin-right: 1rem;

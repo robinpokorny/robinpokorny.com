@@ -2,6 +2,10 @@
    Entries (Posts, collection documents, etc.)
    ========================================================================== */
 
+@use "functions" as *;
+@use "mixins" as *;
+@use "variables" as *;
+
 .entry {
   @include clearfix();
   margin-bottom: 2rem;

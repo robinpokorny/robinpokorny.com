@@ -1,0 +1,26 @@
+@use "sass:list";
+@use "sass:math";
+
+@function _px-to-em($value) {
+  @if math.unit($value) == "px" {
+    @return math.div($value, 16px) * 1em;
+  }
+  @return $value;
+}
+
+@mixin breakpoint($query) {
+  @if list.length($query) == 2 {
+    $feature: list.nth($query, 1);
+    $value: _px-to-em(list.nth($query, 2));
+
+    @media (#{$feature}: #{$value}) {
+      @content;
+    }
+  } @else {
+    $value: _px-to-em($query);
+
+    @media (min-width: #{$value}) {
+      @content;
+    }
+  }
+}

@@ -4,6 +4,7 @@
 
 /* Breakpoint widths */
 @use "sass:math";
+@use "functions" as *;
 
 $small: 320px !default;
 $medium: 768px !default;

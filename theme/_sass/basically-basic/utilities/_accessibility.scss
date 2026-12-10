@@ -2,6 +2,8 @@
    Accessibility Modules
    ========================================================================== */
 
+@use "../variables" as *;
+
 /* Text meant only for screen readers */
 .screen-reader-text,
 .screen-reader-text span,
